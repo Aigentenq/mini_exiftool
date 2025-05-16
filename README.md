@@ -7,7 +7,7 @@ maintain is built upon real case scenarios where files are corrupted during reco
 
 maintain __will never overwrite your original files__, but will instead create new ones if needed. Using it is completely safe.
 
-# maintain
+# symmetrical
 
 Works on __Linux__, __MacOS__ and __Windows__.
 
